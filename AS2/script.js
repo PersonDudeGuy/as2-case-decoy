@@ -1,5 +1,5 @@
 let zoomMultiplier = 1.5;
-let velX = 10;
+let velX = 50;
 let totalTrack = 0;
 let done = false;
 let caseWidth = VhToPx(20 * 1.5);   
@@ -296,7 +296,7 @@ function frame()
     {
         totalTrack += velX;
         zoomTrack = totalTrack * zoomMultiplier;
-        velX -= 0.05;
+        velX -= 0.01;
 
         document.querySelectorAll(".case").forEach(element => {     
             let left = Number(element.dataset.left) + totalTrack;
