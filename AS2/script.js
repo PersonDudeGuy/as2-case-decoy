@@ -148,27 +148,16 @@ document.addEventListener("mousemove", (event) => {
 
 function chooseImage(element)
 {
-    let random = getRandomInt(1,100);
-    let randomShiny = getRandomInt(1, 100);
-    if(randomShiny <= 2)
-    {
-        randomShiny = 0;
-    }
-    else
-    {
-        randomShiny = 101;
-    }
-    let rarity = "grey";
     let image = "";
-    for (let i = 0; i <= rarityChances.length; i++)
+    for (let i = 0; i <= 1; i++)
     {
-        if(random <= rarityChances[i])
+        if(1 == 1)
         {
             element.innerHTML = "";
-            rarity = rarityColors[i];
+            rarity = "darkblue";
             if(images[i].length > 0)
             {
-                imageSource = images[i][getRandomInt(0, images[i].length - 1)];
+                imageSource = "images/aadCommon1.webp";
                 const img = document.createElement("img");
                 img.src = imageSource;
                 img.classList = "caseImage";
